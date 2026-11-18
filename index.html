@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Chirandan Raaman Murugan · Software Engineer</title>
+  <meta name="description" content="Chirandan (Chiru) Raaman Murugan: MS CS at Texas Tech, software engineer working in AI and full-stack. A portfolio you explore as a game of chess. Open to Summer 2027 internships." />
+  <meta name="theme-color" content="#07070f" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Chirandan Raaman Murugan · Your move." />
+  <meta property="og:description" content="MS CS @ Texas Tech · AI & full-stack engineer. A portfolio played as a game of chess: every move opens a section." />
+  <meta property="og:image" content="/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/main.css" />
+</head>
+<body>
+  <a class="skip" href="#panel">Skip to content</a>
+
+  <header class="topbar">
+    <button class="logo" data-action="restart" aria-label="Back to the start">
+      <span class="logo-mark">♞</span><span class="logo-text">chiru<span class="dot">.</span></span>
+    </button>
+    <nav class="section-nav" id="section-nav" aria-label="Sections"></nav>
+    <div class="toggles">
+      <button id="sound-btn" class="tog" data-action="sound" aria-pressed="false">♪ Sound off</button>
+      <button id="theme-btn" class="tog" data-action="theme">◑ Neon</button>
+      <button class="tog accent" data-action="recruiter">Recruiter mode</button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="scene" id="scene" aria-hidden="false">
+      <div class="board-wrap" id="boardwrap">
+        <div class="board" id="board" role="img" aria-label="3D chessboard. Each white piece opens a section of the portfolio."></div>
+      </div>
+      <div class="glow-floor" aria-hidden="true"></div>
+    </div>
+
+    <aside class="panel" id="panel" aria-live="polite">
+      <div class="panel-body" id="panel-body"></div>
+      <nav class="panel-nav" aria-label="Moves">
+        <button class="nav-btn" id="prev" data-action="prev" aria-label="Previous move">↑ Back</button>
+        <button class="nav-btn next" id="next" data-action="next"><span>Next move</span><b id="next-label"></b><i>↓</i></button>
+      </nav>
+    </aside>
+
+    <section class="movelist" id="movelist" aria-label="Move list">
+      <button class="movelist-head" data-action="moves"><span>Moves</span><span class="mono">PGN</span></button>
+      <ol id="movelist-items"></ol>
+    </section>
+
+    <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>
+  </main>
+
+  <div class="recruiter" id="recruiter" role="dialog" aria-modal="true" aria-label="Recruiter view" hidden>
+    <div class="rec-bar">
+      <span>Recruiter mode · everything on one page</span>
+      <div>
+        <button class="btn ghost" onclick="window.print()">Print / PDF</button>
+        <button class="btn primary" id="recruiter-close" data-action="close-recruiter">Back to the board ♞</button>
+      </div>
+    </div>
+    <div id="recruiter-content"></div>
+  </div>
+
+  <noscript>
+    <div style="padding:24px;font-family:system-ui;color:#eee;background:#07070f">
+      <h1>Chirandan Raaman Murugan</h1>
+      <p>Software Engineer · MS CS @ Texas Tech · Open to Summer 2027 internships</p>
+      <p><a href="mailto:cmurugan@ttu.edu">cmurugan@ttu.edu</a> · <a href="https://www.linkedin.com/in/chirandan">LinkedIn</a> · <a href="https://github.com/chiru-6">GitHub</a> · <a href="/Chirandan_Murugan_Resume.pdf">Résumé</a></p>
+    </div>
+  </noscript>
+  <script type="module" src="/assets/main.js"></script>
+</body>
+</html>
