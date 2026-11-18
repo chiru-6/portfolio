@@ -122,7 +122,10 @@ export const PROJECTS: Project[] = [
       "Upload a PDF or paste lecture notes and get a TextRank summary, key terms, flip-card flashcards mined from definitions, and fill-in-the-blank quizzes. All the NLP is implemented in the app itself, with no paid AI API.",
     tech: ["Python", "Flask", "scikit-learn", "NetworkX", "React", "TypeScript"],
     context: "Personal project · 2026",
-    links: [{ label: "Code", href: "https://github.com/chiru-6/studyspark" }],
+    links: [
+      { label: "Live", href: "https://studyspark-pnnb.onrender.com/" },
+      { label: "Code", href: "https://github.com/chiru-6/studyspark" },
+    ],
     accent: "#8b5cf6",
   },
   {
