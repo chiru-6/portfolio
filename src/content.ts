@@ -14,7 +14,6 @@ export const PROFILE = {
     linkedin: "https://www.linkedin.com/in/chirandan",
     leetcode: "https://leetcode.com/u/chiru6/",
     blog: "https://c2.hashnode.dev",
-    resume: "/Chirandan_Murugan_Resume.pdf",
   },
   chessUsername: "chiru6",
   /** Optional: a Formspree form id (e.g. "xyzabcd") to receive messages. Empty = opens the visitor's email app. */

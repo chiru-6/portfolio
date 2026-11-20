@@ -61,8 +61,7 @@ function about(i: number) {
   <h2>About me</h2>
   <p class="lead">${ABOUT.intro}</p>
   ${ABOUT.body.map((p) => `<p>${p}</p>`).join("")}
-  <dl class="facts">${ABOUT.facts.map((f) => `<div><dt>${f.label}</dt><dd>${f.value}</dd></div>`).join("")}</dl>
-  <a class="btn ghost" href="${PROFILE.links.resume}" target="_blank" rel="noopener">${ICON.doc} Résumé (PDF)</a>`;
+  <dl class="facts">${ABOUT.facts.map((f) => `<div><dt>${f.label}</dt><dd>${f.value}</dd></div>`).join("")}</dl>`;
 }
 
 function experience(i: number, step: Step) {
@@ -150,7 +149,6 @@ function contact(i: number) {
     <a href="${PROFILE.links.linkedin}" target="_blank" rel="noopener">${ICON.linkedin}<span>LinkedIn</span></a>
     <a href="${PROFILE.links.github}" target="_blank" rel="noopener">${ICON.github}<span>GitHub</span></a>
     <a href="${PROFILE.links.leetcode}" target="_blank" rel="noopener">${ICON.leetcode}<span>LeetCode</span></a>
-    <a href="${PROFILE.links.resume}" target="_blank" rel="noopener">${ICON.doc}<span>Résumé</span></a>
   </div>
   <form class="contact-form" id="contact-form">
     <div class="row"><input name="name" placeholder="Your name" required maxlength="80" aria-label="Your name"><input name="email" type="email" placeholder="Your email" required maxlength="120" aria-label="Your email"></div>
@@ -176,7 +174,6 @@ export function renderRecruiter(): string {
         <a href="${PROFILE.links.linkedin}" target="_blank" rel="noopener">${ICON.linkedin} LinkedIn</a>
         <a href="${PROFILE.links.github}" target="_blank" rel="noopener">${ICON.github} GitHub</a>
         <a href="${PROFILE.links.leetcode}" target="_blank" rel="noopener">${ICON.leetcode} LeetCode</a>
-        <a href="${PROFILE.links.resume}" target="_blank" rel="noopener">${ICON.doc} Résumé PDF</a>
       </div>
     </header>
     <section><h2>About</h2><p>${ABOUT.intro}</p>${ABOUT.body.map((p) => `<p>${p}</p>`).join("")}</section>
