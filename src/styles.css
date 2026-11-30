@@ -354,7 +354,14 @@ body.rec-open .stage, body.rec-open .topbar { visibility: hidden; }
   .rec-projects { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {
-  .toggles .tog.accent { display: none; }
+  /* Recruiter mode is the fastest path for a recruiter on a phone, so it keeps its top-bar slot; sound gives way. */
+  #sound-btn { display: none; }
+  .toggles .tog.accent { padding: 6px 10px; }
+  .hero-name { font-size: 34px; }
+  .hero-tag { font-size: 17px; }
+  .actions { gap: 8px; }
+  .actions .btn { padding: 9px 13px; font-size: 13.5px; }
+  .panel-body .hint { display: none; }
   .link-grid { grid-template-columns: 1fr 1fr; }
   .contact-form .row { grid-template-columns: 1fr; }
   .mini-timeline { grid-template-columns: 1fr 1fr; }

@@ -2,7 +2,7 @@
 
 My portfolio, played as a game of chess. Every white move opens a section, and the game ends in a real **Scholar's Mate**: `Qxf7#` is the contact page.
 
-🔗 **Live:** _add your Vercel URL here_
+🔗 **Live:** https://portfolio-delta-black-88.vercel.app/
 
 ![Preview](public/og.png)
 
