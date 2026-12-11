@@ -10,11 +10,11 @@ My portfolio, played as a game of chess. Every white move opens a section, and t
 |---|---|---|
 | 1. e4 | e-pawn | About |
 | 2–5. Ra3 Rc3 Rc5 Ra5 | Rook lift | Experience (one internship per move) |
-| 6–11. Nh3 Nf4 Ng6 Ne7 Nd5 Nc3 | Knight tour | Projects (one project per jump) |
-| 12. Bc4 | Bishop | Skills |
-| 13. Qh5 | Queen | Highlights, live chess rating & a mate-in-one puzzle |
-| 14–16. b4 b5 b6 | b-pawn march | Education (b8 = promotion = my next internship) |
-| 17. Qxf7# | Queen | Contact |
+| 6–19. Nh3 Nf4 Ng6 Ne7 Nd5 Nb4 Na6 Nc5 Nb3 Nd4 Nf5 Nh6 Ng4 Ne3 | Knight tour | Projects (one project per jump) |
+| 20. Bc4 | Bishop | Skills |
+| 21. Qh5 | Queen | Highlights, live chess rating & a mate-in-one puzzle |
+| 22–24. b4 b5 b6 | b-pawn march | Education (b8 = promotion = my next internship) |
+| 25. Qxf7# | Queen | Contact |
 
 Every move is legal, and the final position really is checkmate.
 

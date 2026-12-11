@@ -115,6 +115,84 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    name: "Grounded",
+    tagline: "A chatbot that only answers from your sources",
+    description:
+      "A public chatbot that answers strictly from a curated knowledge base, cites numbered source excerpts and says \"I don't know\" when the sources don't cover a question. Visitors rate answers, and an admin inbox turns each correction into a new knowledge entry plus a regression test, so the bot improves through retrieval rather than unreviewed fine-tuning.",
+    tech: ["TypeScript", "React", "Cloudflare Workers", "D1 full-text search", "Workers AI · Llama 3.3 70B", "RAG"],
+    context: "Personal project · 2026",
+    links: [
+      { label: "Live", href: "https://grounded-chatbot.chirandan.workers.dev" },
+      { label: "Code", href: "https://github.com/chiru-6/grounded-chatbot" },
+    ],
+    accent: "#06b6d4",
+  },
+  {
+    name: "BTC Trading Bot",
+    tagline: "Honest ML research on Bitcoin, then paper trading",
+    description:
+      "Pulls Coinbase market data, engineers 17 features and trains classifiers with embargoed walk-forward validation, then backtests them after fees and slippage against buy-and-hold before running the winner as a paper-trading bot. Most of the code exists to stop backtests from lying: no-lookahead tests, a true holdout and selection-bias warnings.",
+    tech: ["Python", "scikit-learn", "pandas", "NumPy", "Matplotlib", "GitHub Actions"],
+    context: "Personal project · 2026",
+    links: [
+      { label: "Live", href: "https://chiru-6.github.io/btc-trading-bot/" },
+      { label: "Code", href: "https://github.com/chiru-6/btc-trading-bot" },
+    ],
+    accent: "#f7931a",
+  },
+  {
+    name: "raft-kv",
+    tagline: "A distributed key-value store on my own Raft",
+    description:
+      "A strongly consistent key-value store built on a from-scratch Raft implementation in Go with zero dependencies. It has Pre-Vote, fast log backtracking, CRC-checked durable storage and group commit (about 3× durable write throughput), plus linearizable reads, compare-and-swap and exactly-once writes. Kill the leader and a new one is elected in about a quarter of a second.",
+    tech: ["Go", "Raft consensus", "Distributed systems", "HTTP", "CI"],
+    context: "Personal project · 2026",
+    links: [
+      { label: "Live", href: "https://chiru-6.github.io/raft-kv/" },
+      { label: "Code", href: "https://github.com/chiru-6/raft-kv" },
+    ],
+    accent: "#00add8",
+  },
+  {
+    name: "Intern Radar",
+    tagline: "A daily data pipeline for internship postings",
+    description:
+      "Collects internship postings from SimplifyJobs, Greenhouse and Lever every morning, then cleans, deduplicates and tracks each one from open to closed in dbt on DuckDB. The first run turned 17,641 raw listings into 15,108 unique postings, and a GitHub Actions cron republishes the trends dashboard daily.",
+    tech: ["Python", "dbt", "DuckDB", "SQL", "GitHub Actions", "GitHub Pages"],
+    context: "Personal project · 2026",
+    links: [
+      { label: "Live", href: "https://chiru-6.github.io/intern-radar/" },
+      { label: "Code", href: "https://github.com/chiru-6/intern-radar" },
+    ],
+    accent: "#a855f7",
+  },
+  {
+    name: "Forge",
+    tagline: "A local coding workbench on a LoRA fine-tune",
+    description:
+      "A coding-assistant site backed by Qwen2.5-Coder-1.5B and a LoRA adapter I trained myself, with Build, Explain and Debug modes for Python and JavaScript. It runs locally with no paid API, and the repo includes the training script, dataset and a measured training report.",
+    tech: ["Python", "PyTorch", "Transformers", "PEFT / LoRA", "Qwen2.5-Coder"],
+    context: "Personal project · 2026",
+    links: [
+      { label: "Live", href: "https://chiru-6.github.io/forge-coder/" },
+      { label: "Code", href: "https://github.com/chiru-6/forge-coder" },
+    ],
+    accent: "#ef4444",
+  },
+  {
+    name: "One Health Hub",
+    tagline: "Advaya National Hackathon 2025 · Finalist",
+    description:
+      "A full-stack healthcare app for storing medical records, tracking pills with reminders and finding health information. Its AI service is a RAG chatbot that retrieves from a medical knowledge base with BM25 and streams answers from a Groq LLM, alongside a medical-text simplifier.",
+    tech: ["React", "Node.js", "Express", "MongoDB", "Flask", "BM25", "Groq"],
+    context: "Hackathon · Finalist · Team of 3 · 2025",
+    links: [
+      { label: "Live", href: "https://one-health-hub.onrender.com" },
+      { label: "Code", href: "https://github.com/chiru-6/One_Health_Hub" },
+    ],
+    accent: "#f43f5e",
+  },
+  {
     name: "StudySpark",
     tagline: "Notes → summaries, flashcards & quizzes",
     description:
@@ -128,6 +206,45 @@ export const PROJECTS: Project[] = [
     accent: "#8b5cf6",
   },
   {
+    name: "ArenaTrack",
+    tagline: "Open-field mouse tracking in the browser",
+    description:
+      "Load a top-down video of a mouse or rat and it tracks the animal frame by frame with background subtraction, then reports distance, speed, time in center, center entries and immobility, with path, heatmap and CSV export. A built-in simulator checks its own accuracy: about 0.24 cm mean position error.",
+    tech: ["JavaScript", "Canvas", "Computer vision", "No dependencies"],
+    context: "Personal project · 2026",
+    links: [
+      { label: "Live", href: "https://chiru-6.github.io/arenatrack/" },
+      { label: "Code", href: "https://github.com/chiru-6/arenatrack" },
+    ],
+    accent: "#14b8a6",
+  },
+  {
+    name: "ReliaLab",
+    tagline: "Reliability statistics for rehab research",
+    description:
+      "Paste a subjects × sessions table and get all six intraclass correlation coefficients with 95% CIs, SEM, MDC95 and a Bland–Altman plot, plus a teaching simulator. It reproduces the published Shrout & Fleiss (1979) example and matches the Pingouin library.",
+    tech: ["JavaScript", "Statistics", "Data viz", "No dependencies"],
+    context: "Personal project · 2026",
+    links: [
+      { label: "Live", href: "https://chiru-6.github.io/relialab/" },
+      { label: "Code", href: "https://github.com/chiru-6/relialab" },
+    ],
+    accent: "#eab308",
+  },
+  {
+    name: "DairyDesk",
+    tagline: "Dairy shop management, rebuilt",
+    description:
+      "A full rewrite of a PHP/MySQL dairy shop system as a fast single-page app: point-of-sale billing, invoices, stock tracking, reports and CSV export. It fixes the original's SQL injection and unsalted MD5 passwords and snapshots prices on each invoice, all in one dependency-free file.",
+    tech: ["JavaScript", "HTML/CSS", "Web Crypto", "localStorage"],
+    context: "Personal project · 2026",
+    links: [
+      { label: "Live", href: "https://chiru-6.github.io/dairydesk/" },
+      { label: "Code", href: "https://github.com/chiru-6/dairydesk" },
+    ],
+    accent: "#60a5fa",
+  },
+  {
     name: "Chiru: Monthly Budget",
     tagline: "A calmer home for your monthly budget",
     description:
@@ -139,16 +256,6 @@ export const PROJECTS: Project[] = [
       { label: "Code", href: "https://github.com/chiru-6/chiru-monthly-budget" },
     ],
     accent: "#22c55e",
-  },
-  {
-    name: "One Health Hub",
-    tagline: "Advaya National Hackathon",
-    description:
-      "A healthcare platform that brings together medication tracking, AI specialist matching and community knowledge sharing. A Flask recommendation engine uses TF-IDF and cosine similarity to map symptoms to specialists, alongside pill reminders with push notifications and a patient forum.",
-    tech: ["Flask", "TF-IDF", "Cosine similarity", "JavaScript"],
-    context: "Hackathon · Team of 3 · Apr 2025",
-    links: [{ label: "Code", href: "https://github.com/chiru-6/One_Health_Hub" }],
-    accent: "#f43f5e",
   },
   {
     name: "Aircraft Test-Data & Load Analysis",
@@ -183,10 +290,10 @@ export const PROJECTS: Project[] = [
 ];
 
 export const SKILLS: { group: string; items: string[] }[] = [
-  { group: "Languages", items: ["Python", "Java", "C++", "C", "JavaScript", "TypeScript", "Dart", "SQL", "HTML/CSS"] },
+  { group: "Languages", items: ["Python", "Go", "Java", "C++", "C", "JavaScript", "TypeScript", "Dart", "SQL", "HTML/CSS"] },
   { group: "Web & Mobile", items: ["React", "Next.js", "Node.js", "Flask", "Django", "Flutter", "React Native"] },
-  { group: "AI / ML & Data", items: ["TensorFlow", "PyTorch", "scikit-learn", "spaCy", "NLTK", "NLP", "Tableau", "Power BI"] },
-  { group: "Data & Cloud", items: ["MySQL", "MongoDB", "SQLite", "Firebase", "Cloudflare D1", "AWS", "Docker"] },
+  { group: "AI / ML & Data", items: ["TensorFlow", "PyTorch", "scikit-learn", "spaCy", "NLTK", "NLP", "RAG", "LoRA fine-tuning", "Tableau", "Power BI"] },
+  { group: "Data & Cloud", items: ["MySQL", "MongoDB", "SQLite", "Firebase", "DuckDB", "dbt", "Cloudflare Workers & D1", "AWS", "Docker"] },
   { group: "Craft", items: ["Git & GitHub", "CI/CD", "Code review", "Testing", "Data structures", "OOP"] },
 ];
 
@@ -195,7 +302,7 @@ export const HIGHLIGHTS = {
     { title: "1st place, Inter-Department Chess Competition", detail: "Chess Club, CMR Institute of Technology · 30 players", year: "2025", icon: "♛" },
     { title: "1st place, Cyber Ninja", detail: "Cybersecurity group discussion · Coding Ninjas Club, CMRIT", year: "2022", icon: "🛡" },
     { title: "3rd place, Technocrat coding competition", detail: "Synchronize Science & IT fest · 50 participants", year: "2018", icon: "⌨" },
-    { title: "Advaya National Hackathon", detail: "Built One Health Hub with a team of 3", year: "2025", icon: "⚡" },
+    { title: "Finalist, Advaya National Hackathon", detail: "Built One Health Hub with a team of 3", year: "2025", icon: "⚡" },
   ],
   certifications: [
     "Web Development Masterclass · Udemy (2024)",
